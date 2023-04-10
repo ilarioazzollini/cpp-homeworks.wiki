@@ -1,7 +1,7 @@
 ```
 Author: ilarioazzollini
-Branch: example-task
-Commit: 0e760577c48d94c3742f5e62186ac123f8eeb029
+Branch: hello-homework
+Commit: d37cdef0d0c29aeb81354466cac036b543e48be2
 ```
 # Test results
 | Homework Name | Task Name | Test Name | Result |
