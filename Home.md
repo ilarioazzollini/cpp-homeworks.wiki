@@ -1,7 +1,7 @@
 ```
 Author: ilarioazzollini
 Branch: library
-Commit: da37640ea8a90fbe58f15aa839c958d9e9305d7a
+Commit: 13017f13661fac88474490ea4756c797d1840c9a
 ```
 # Test results
 | Homework Name | Task Name | Test Name | Result |
@@ -19,158 +19,106 @@ Commit: da37640ea8a90fbe58f15aa839c958d9e9305d7a
 | Homework 4 | Strings processing library | Configure CMake | ✅ |
 |  |  | Build code | ✅ |
 |  |  | Run your tests | ✅ |
-|  |  | Inject and build validation tests | ❌ |
+|  |  | Inject and build validation tests | ✅ |
+|  |  | Run your and validation tests | ❌ |
 |  | Strings processing binaries | Configure CMake | ✅ |
 |  |  | Build code | ✅ |
 |  |  | Split string | ✅ |
-|  |  | Trim string | ❌ |
+|  |  | Trim string | ✅ |
 
 # Encountered errors
 
-<details><summary><b>Homework 4 | Strings processing library | Inject and build validation tests</b></summary>
+<details><summary><b>Homework 4 | Strings processing library | Run your and validation tests</b></summary>
 
 
-**`Status code`** 2
+**`Status code`** 8
 
 **`stderr`**
 ```css
-/tmp/homework_checker/no_strings_attached_be01f9bd7e67fdf8eb28ee35431a3dbd/validation_tests/test_string_split.cpp:5:28: error: ‘Split’ has not been declared in ‘no_strings_attached’
-    5 | using no_strings_attached::Split;
-      |                            ^~~~~
-/tmp/homework_checker/no_strings_attached_be01f9bd7e67fdf8eb28ee35431a3dbd/validation_tests/test_string_split.cpp: In member function ‘virtual void SplitValidationTest_SplitDelimeterNotFound_Test::TestBody()’:
-/tmp/homework_checker/no_strings_attached_be01f9bd7e67fdf8eb28ee35431a3dbd/validation_tests/test_string_split.cpp:10:31: error: ‘Split’ was not declared in this scope; did you mean ‘no_strings_attached::string_split::Split’?
-   10 |   const auto split_on_empty = Split("", " ");
-      |                               ^~~~~
-      |                               no_strings_attached::string_split::Split
-In file included from /tmp/homework_checker/no_strings_attached_be01f9bd7e67fdf8eb28ee35431a3dbd/validation_tests/test_string_split.cpp:2:
-/tmp/homework_checker/no_strings_attached_be01f9bd7e67fdf8eb28ee35431a3dbd/no_strings_attached/string_split.h:10:26: note: ‘no_strings_attached::string_split::Split’ declared here
-   10 | std::vector<std::string> Split(const std::string &str,
-      |                          ^~~~~
-/tmp/homework_checker/no_strings_attached_be01f9bd7e67fdf8eb28ee35431a3dbd/validation_tests/test_string_trim.cpp:5:28: error: ‘Side’ has not been declared in ‘no_strings_attached’
-    5 | using no_strings_attached::Side;
-      |                            ^~~~
-/tmp/homework_checker/no_strings_attached_be01f9bd7e67fdf8eb28ee35431a3dbd/validation_tests/test_string_trim.cpp:6:28: error: ‘Trim’ has not been declared in ‘no_strings_attached’
-    6 | using no_strings_attached::Trim;
-      |                            ^~~~
-/tmp/homework_checker/no_strings_attached_be01f9bd7e67fdf8eb28ee35431a3dbd/validation_tests/test_string_split.cpp: In member function ‘virtual void SplitValidationTest_SplitTwoWordsOnString_Test::TestBody()’:
-/tmp/homework_checker/no_strings_attached_be01f9bd7e67fdf8eb28ee35431a3dbd/validation_tests/test_string_split.cpp:25:22: error: ‘Split’ was not declared in this scope; did you mean ‘no_strings_attached::string_split::Split’?
-   25 |   const auto split = Split(test_string, " ");
-      |                      ^~~~~
-      |                      no_strings_attached::string_split::Split
-In file included from /tmp/homework_checker/no_strings_attached_be01f9bd7e67fdf8eb28ee35431a3dbd/validation_tests/test_string_split.cpp:2:
-/tmp/homework_checker/no_strings_attached_be01f9bd7e67fdf8eb28ee35431a3dbd/no_strings_attached/string_split.h:10:26: note: ‘no_strings_attached::string_split::Split’ declared here
-   10 | std::vector<std::string> Split(const std::string &str,
-      |                          ^~~~~
-/tmp/homework_checker/no_strings_attached_be01f9bd7e67fdf8eb28ee35431a3dbd/validation_tests/test_string_trim.cpp: In member function ‘virtual void TrimValidationTest_TrimEmpty_Test::TestBody()’:
-/tmp/homework_checker/no_strings_attached_be01f9bd7e67fdf8eb28ee35431a3dbd/validation_tests/test_string_trim.cpp:11:35: error: ‘Trim’ was not declared in this scope; did you mean ‘no_strings_attached::string_trim::Trim’?
-   11 |   const auto trimmed_both_sides = Trim(test_string);
-      |                                   ^~~~
-      |                                   no_strings_attached::string_trim::Trim
-In file included from /tmp/homework_checker/no_strings_attached_be01f9bd7e67fdf8eb28ee35431a3dbd/validation_tests/test_string_trim.cpp:2:
-/tmp/homework_checker/no_strings_attached_be01f9bd7e67fdf8eb28ee35431a3dbd/no_strings_attached/string_trim.h:10:13: note: ‘no_strings_attached::string_trim::Trim’ declared here
-   10 | std::string Trim(const std::string& str);
-      |             ^~~~
-/tmp/homework_checker/no_strings_attached_be01f9bd7e67fdf8eb28ee35431a3dbd/validation_tests/test_string_split.cpp: In member function ‘virtual void SplitValidationTest_SplitMoreWords_Test::TestBody()’:
-/tmp/homework_checker/no_strings_attached_be01f9bd7e67fdf8eb28ee35431a3dbd/validation_tests/test_string_split.cpp:35:22: error: ‘Split’ was not declared in this scope; did you mean ‘no_strings_attached::string_split::Split’?
-   35 |   const auto split = Split(test_string, "__");
-      |                      ^~~~~
-      |                      no_strings_attached::string_split::Split
-In file included from /tmp/homework_checker/no_strings_attached_be01f9bd7e67fdf8eb28ee35431a3dbd/validation_tests/test_string_split.cpp:2:
-/tmp/homework_checker/no_strings_attached_be01f9bd7e67fdf8eb28ee35431a3dbd/no_strings_attached/string_split.h:10:26: note: ‘no_strings_attached::string_split::Split’ declared here
-   10 | std::vector<std::string> Split(const std::string &str,
-      |                          ^~~~~
-/tmp/homework_checker/no_strings_attached_be01f9bd7e67fdf8eb28ee35431a3dbd/validation_tests/test_string_trim.cpp: In member function ‘virtual void TrimValidationTest_TrimTrivial_Test::TestBody()’:
-/tmp/homework_checker/no_strings_attached_be01f9bd7e67fdf8eb28ee35431a3dbd/validation_tests/test_string_trim.cpp:23:35: error: ‘Trim’ was not declared in this scope; did you mean ‘no_strings_attached::string_trim::Trim’?
-   23 |   const auto trimmed_both_sides = Trim(test_string);
-      |                                   ^~~~
-      |                                   no_strings_attached::string_trim::Trim
-In file included from /tmp/homework_checker/no_strings_attached_be01f9bd7e67fdf8eb28ee35431a3dbd/validation_tests/test_string_trim.cpp:2:
-/tmp/homework_checker/no_strings_attached_be01f9bd7e67fdf8eb28ee35431a3dbd/no_strings_attached/string_trim.h:10:13: note: ‘no_strings_attached::string_trim::Trim’ declared here
-   10 | std::string Trim(const std::string& str);
-      |             ^~~~
-/tmp/homework_checker/no_strings_attached_be01f9bd7e67fdf8eb28ee35431a3dbd/validation_tests/test_string_split.cpp: In member function ‘virtual void SplitValidationTest_RepeatedString_Test::TestBody()’:
-/tmp/homework_checker/no_strings_attached_be01f9bd7e67fdf8eb28ee35431a3dbd/validation_tests/test_string_split.cpp:46:22: error: ‘Split’ was not declared in this scope; did you mean ‘no_strings_attached::string_split::Split’?
-   46 |   const auto split = Split(test_string, "_");
-      |                      ^~~~~
-      |                      no_strings_attached::string_split::Split
-In file included from /tmp/homework_checker/no_strings_attached_be01f9bd7e67fdf8eb28ee35431a3dbd/validation_tests/test_string_split.cpp:2:
-/tmp/homework_checker/no_strings_attached_be01f9bd7e67fdf8eb28ee35431a3dbd/no_strings_attached/string_split.h:10:26: note: ‘no_strings_attached::string_split::Split’ declared here
-   10 | std::vector<std::string> Split(const std::string &str,
-      |                          ^~~~~
-/tmp/homework_checker/no_strings_attached_be01f9bd7e67fdf8eb28ee35431a3dbd/validation_tests/test_string_trim.cpp: In member function ‘virtual void TrimValidationTest_TrimCorrect_Test::TestBody()’:
-/tmp/homework_checker/no_strings_attached_be01f9bd7e67fdf8eb28ee35431a3dbd/validation_tests/test_string_trim.cpp:39:35: error: ‘Trim’ was not declared in this scope; did you mean ‘no_strings_attached::string_trim::Trim’?
-   39 |   const auto trimmed_both_sides = Trim(test_string);
-      |                                   ^~~~
-      |                                   no_strings_attached::string_trim::Trim
-In file included from /tmp/homework_checker/no_strings_attached_be01f9bd7e67fdf8eb28ee35431a3dbd/validation_tests/test_string_trim.cpp:2:
-/tmp/homework_checker/no_strings_attached_be01f9bd7e67fdf8eb28ee35431a3dbd/no_strings_attached/string_trim.h:10:13: note: ‘no_strings_attached::string_trim::Trim’ declared here
-   10 | std::string Trim(const std::string& str);
-      |             ^~~~
-gmake[2]: *** [validation_tests/CMakeFiles/validation_tests.dir/build.make:76: validation_tests/CMakeFiles/validation_tests.dir/test_string_split.cpp.o] Error 1
-gmake[2]: *** Waiting for unfinished jobs....
-gmake[2]: *** [validation_tests/CMakeFiles/validation_tests.dir/build.make:90: validation_tests/CMakeFiles/validation_tests.dir/test_string_trim.cpp.o] Error 1
-gmake[1]: *** [CMakeFiles/Makefile2:1235: validation_tests/CMakeFiles/validation_tests.dir/all] Error 2
-gmake: *** [Makefile:146: all] Error 2
+Errors while running CTest
 
 ```
 
 **`stdout`**
 ```
--- CMAKE_BUILD_TYPE: Release
--- Configuring done (0.1s)
--- Generating done (0.0s)
--- Build files have been written to: /tmp/homework_checker/no_strings_attached_be01f9bd7e67fdf8eb28ee35431a3dbd/build
-[  8%] Built target string_split
-[ 17%] Built target gtest
-[ 26%] Built target string_trim
-[ 34%] Built target split_strings
-[ 43%] Built target gmock
-[ 52%] Built target gtest_main
-[ 60%] Built target trim_strings
-[ 69%] Built target gmock_main
-[ 78%] Built target test_string_split
-[ 86%] Built target test_string_trim
-[ 91%] Building CXX object validation_tests/CMakeFiles/validation_tests.dir/test_string_split.cpp.o
-[ 95%] Building CXX object validation_tests/CMakeFiles/validation_tests.dir/test_string_trim.cpp.o
+Internal ctest changing into directory: /tmp/homework_checker/no_strings_attached_be01f9bd7e67fdf8eb28ee35431a3dbd/build
+Test project /tmp/homework_checker/no_strings_attached_be01f9bd7e67fdf8eb28ee35431a3dbd/build
+      Start  1: StringSplit.DelimiterNotFound
+ 1/18 Test  #1: StringSplit.DelimiterNotFound .................   Passed    0.00 sec
+      Start  2: StringSplit.DelimiterFound
+ 2/18 Test  #2: StringSplit.DelimiterFound ....................   Passed    0.00 sec
+      Start  3: StringSplit.SpaceDelimiter
+ 3/18 Test  #3: StringSplit.SpaceDelimiter ....................   Passed    0.00 sec
+      Start  4: StringSplit.ApplicationTest
+ 4/18 Test  #4: StringSplit.ApplicationTest ...................   Passed    0.00 sec
+      Start  5: StringSplitWithExtraInput.DelimiterNotFound
+ 5/18 Test  #5: StringSplitWithExtraInput.DelimiterNotFound ...   Passed    0.00 sec
+      Start  6: StringSplitWithExtraInput.DelimiterFound
+ 6/18 Test  #6: StringSplitWithExtraInput.DelimiterFound ......   Passed    0.00 sec
+      Start  7: StringSplitWithExtraInput.SpaceDelimiter
+ 7/18 Test  #7: StringSplitWithExtraInput.SpaceDelimiter ......   Passed    0.00 sec
+      Start  8: StringSplitWithExtraInput.ApplicationTest
+ 8/18 Test  #8: StringSplitWithExtraInput.ApplicationTest .....   Passed    0.00 sec
+      Start  9: StringTrim.LeftTest
+ 9/18 Test  #9: StringTrim.LeftTest ...........................   Passed    0.00 sec
+      Start 10: StringTrim.RightTest
+10/18 Test #10: StringTrim.RightTest ..........................   Passed    0.00 sec
+      Start 11: StringTrim.ApplicationTest
+11/18 Test #11: StringTrim.ApplicationTest ....................   Passed    0.00 sec
+      Start 12: SplitValidationTest.SplitDelimeterNotFound
+12/18 Test #12: SplitValidationTest.SplitDelimeterNotFound ....   Passed    0.00 sec
+      Start 13: SplitValidationTest.SplitTwoWordsOnString
+13/18 Test #13: SplitValidationTest.SplitTwoWordsOnString .....   Passed    0.00 sec
+      Start 14: SplitValidationTest.SplitMoreWords
+14/18 Test #14: SplitValidationTest.SplitMoreWords ............   Passed    0.00 sec
+      Start 15: SplitValidationTest.RepeatedString
+15/18 Test #15: SplitValidationTest.RepeatedString ............   Passed    0.00 sec
+      Start 16: TrimValidationTest.TrimEmpty
+16/18 Test #16: TrimValidationTest.TrimEmpty ..................   Passed    0.00 sec
+      Start 17: TrimValidationTest.TrimTrivial
+17/18 Test #17: TrimValidationTest.TrimTrivial ................   Passed    0.00 sec
+      Start 18: TrimValidationTest.TrimCorrect
+18/18 Test #18: TrimValidationTest.TrimCorrect ................***Failed    0.00 sec
+Running main() from /tmp/homework_checker/no_strings_attached_be01f9bd7e67fdf8eb28ee35431a3dbd/external/googletest/googletest/src/gtest_main.cc
+Note: Google Test filter = TrimValidationTest.TrimCorrect
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from TrimValidationTest
+[ RUN      ] TrimValidationTest.TrimCorrect
+/tmp/homework_checker/no_strings_attached_be01f9bd7e67fdf8eb28ee35431a3dbd/validation_tests/test_string_trim.cpp:46: Failure
+Expected equality of these values:
+  trimmed_both_sides_explicit
+    Which is: " hello"
+  expected_both_trimmed
+    Which is: "hello"
+Failed to trim string: '  hello '
 
-```
+/tmp/homework_checker/no_strings_attached_be01f9bd7e67fdf8eb28ee35431a3dbd/validation_tests/test_string_trim.cpp:49: Failure
+Expected equality of these values:
+  trimmed_left_side
+    Which is: " hello "
+  expected_left_trimmed
+    Which is: "hello "
+Failed to trim string: '  hello '
+
+[  FAILED  ] TrimValidationTest.TrimCorrect (0 ms)
+[----------] 1 test from TrimValidationTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 0 tests.
+[  FAILED  ] 1 test, listed below:
+[  FAILED  ] TrimValidationTest.TrimCorrect
+
+ 1 FAILED TEST
 
 
---------
+94% tests passed, 1 tests failed out of 18
 
-</details>
+Total Test time (real) =   0.05 sec
 
-
-<details><summary><b>Homework 4 | Strings processing binaries | Trim string</b></summary>
-
-
-**`Status code`** 13
-
-**`Input`**
-```
-echo "  hello world   " | ./build/examples/trim_strings
-```
-
-**`Output mismatch`**
-```diff
---- Actual output
-
-+++ Expected output
-
-@@ -1,3 +1,3 @@
-
- Example program that trims strings.
- Please enter a string:
--Your trimmed string: ' hello world  '
-+Your trimmed string: 'hello world'
-
-```
-
-**`stdout`**
-```
-Example program that trims strings.
-Please enter a string:
-Your trimmed string: ' hello world  '
+The following tests FAILED:
+	 18 - TrimValidationTest.TrimCorrect (Failed)
 
 ```
 
