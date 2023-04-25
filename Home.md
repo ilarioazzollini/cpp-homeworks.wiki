@@ -1,7 +1,7 @@
 ```
 Author: ilarioazzollini
 Branch: library
-Commit: 3ba84e3c8078fba8691385a642a33d04c1d29cbc
+Commit: f6bf53b5b8a4fdb43912cd083a699ce3df202c8b
 ```
 # Test results
 | Homework Name | Task Name | Test Name | Result |
@@ -20,28 +20,10 @@ Commit: 3ba84e3c8078fba8691385a642a33d04c1d29cbc
 |  |  | Build code | ✅ |
 |  |  | Run your tests | ✅ |
 |  |  | Inject and build validation tests | ✅ |
-|  |  | Run your and validation tests | ❌ |
+|  |  | Run your and validation tests | ✅ |
 |  | Strings processing binaries | Configure CMake | ✅ |
 |  |  | Build code | ✅ |
 |  |  | Split string | ✅ |
 |  |  | Trim string | ✅ |
-
-# Encountered errors
-
-<details><summary><b>Homework 4 | Strings processing library | Run your and validation tests</b></summary>
-
-
-**`Status code`** 42
-
-**`stderr`**
-```css
-Timeout: command 'ctest --test-dir build --output-on-failure' ran longer than 60 seconds
-```
-
-
---------
-
-</details>
-
 --------
 With ❤️ from Homework Bot 🤖
